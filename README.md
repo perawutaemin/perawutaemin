@@ -21,7 +21,7 @@ I'm a master's student in Data Science who enjoys working with data and AI, and 
 
 ### Publications
 
-1. **Eiamin, P.**, Bouvry, P., Chophuk, P., & Methiyothin, T. (2026). *Forecasting Dengue Fever in Thailand Using Cross-Country Case Correlation and Weather Features.* ICTC 2026.
+1. **Eiamin, P.**, Bouvry, P., Chophuk, P., & Methiyothin, T. (2026). *Forecasting Dengue Fever in Thailand Using Cross-Country Case Correlation and Weather Features.* ICTC 2026. IEEE. [DOI](https://doi.org/10.1109/ictc71249.2026.11796649)
 
 2. **Eiamin, P.**, Methiyothin, T., & Chophuk, P. (2026). *A Two-Stage Comparative Study of Thai-Suitable Speech Models for Phoneme-Level Mispronunciation Detection.* JCSSE 2026. IEEE. [DOI](https://doi.org/10.1109/jcsse68839.2026.11597078)
 
